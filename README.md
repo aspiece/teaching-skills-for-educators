@@ -16,6 +16,13 @@ Reusable instructions for working with an AI assistant on everyday teaching task
 
 [See the worked example](examples/loop-tracing.md) for the result, including what changed after review. You can use the prompts without a GitHub account.
 
+## Project and media skills (v1.0)
+
+- [Project Quality](skills/project-quality/SKILL.md): UX, accessibility, functional and security checks for websites and apps.
+- [Media Production](skills/media-production/SKILL.md): reusable graphics, diagrams and video workflows.
+- [Social Content](skills/social-content/SKILL.md): prepare posts, reels and stories, with authorized publication separate.
+- [Tool catalog](TOOL-CATALOG.md): choose tools and follow upstream setup only when a project needs them.
+
 ## Sharing and adapting
 
 Download the Markdown or copy it into your own materials. Use the fictional examples as starting points, and substitute only materials you have permission to use. See [how new skills are prepared](CONTRIBUTING.md).
